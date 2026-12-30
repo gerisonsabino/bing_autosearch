@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "bun --hot server.ts",
-    "build": "bun build src/main.ts --outdir js --target browser --minify",
+    "build": "bun build src/main.ts --outfile js/main.js --target browser --minify",
     "start": "bun server.ts",
     "typecheck": "tsc --noEmit"
   },
